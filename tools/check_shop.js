@@ -127,7 +127,7 @@ assert.deepEqual(facets('origin'), Array.from(new Set(catalog.map(coffee => coff
 assert.deepEqual(Array.from(new Set(catalog.flatMap(coffee => coffee.processes))).filter(process => !facets('process').includes(process)), [],
   'A process filter for each process');
 const product = read('product.html');
-assert(product.includes('<title>' + catalog[0].name + ' | Lights Landing Coffee</title>') && !CJK.test(product.split('data-product-name>')[1].split('<')[0]) &&
+assert(product.includes('<title>' + catalog[0].name + ' | LIT Coffee</title>') && !CJK.test(product.split('data-product-name>')[1].split('<')[0]) &&
   product.includes('data-product-price>' + shop.priceLabel(catalog[0]) + '<'), 'The coffee page shows the first coffee before it loads');
 // Email reservations: hidden until an https endpoint is configured.
 const config = load().shop && vm.runInContext('window.LIGHTS.reserve', (() => {
