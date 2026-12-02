@@ -1,4 +1,4 @@
-/* Behaviour for Lights Landing Coffee.
+/* Behaviour for LIT Coffee.
    Pages carry their own English text; this file puts them into Chinese
    when asked, draws the coffee cards from assets/data.js, and runs the
    wishlist, the shelf's search, filters and sort, each coffee's page, the
@@ -738,7 +738,7 @@
     if (!root || !SHOP) { return; }
     var coffee = findCoffee(param('id')) || DATA.coffees[0];
     function paint() {
-      document.title = L(coffee.name + ' | Lights Landing Coffee', coffee.zh.name + ' | 陆光咖啡');
+      document.title = L(coffee.name + ' | LIT Coffee', coffee.zh.name + ' | 陆光咖啡');
       text('[data-product-eyebrow]', loc(coffee, 'origin') + ' · ' + processCue(coffee));
       // In Chinese the name is the card's Chinese, with its English below.
       lines(text('[data-product-name]', ''), isZh() ? coffee.card.zh : coffee.card.en);
@@ -796,7 +796,7 @@
   var shownGuide = null;
   function paintGuide(guide) {
     shownGuide = guide;
-    document.title = L(guide.title + ' | Lights Landing Coffee', guide.zh.title + ' | 陆光咖啡');
+    document.title = L(guide.title + ' | LIT Coffee', guide.zh.title + ' | 陆光咖啡');
     var image = $('[data-guide-image]');
     image.src = guide.image;
     image.alt = loc(guide, 'alt');

@@ -1,4 +1,4 @@
-/* Catalogue and brew guides for Lights Landing Coffee.
+/* Catalogue and brew guides for LIT Coffee.
    The five coffees on sale, cheapest first. Names, lots, processes, tasting
    notes and farm stories are translated from the roaster's notes for each
    coffee; prices and sizes are the shop's.

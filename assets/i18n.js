@@ -84,7 +84,7 @@ window.LIGHTS_ZH = {
   "guide.oursText": "每支咖啡的页面上，都有烘焙师为锥形滤杯和蛋糕滤杯写的配方。",
   "guide.pick": "选一支咖啡",
   "home.address": "中国长沙市黄兴南路12号2楼<br>每天 9:30–20:00",
-  "home.eyebrow": "陆光咖啡 · Lights Landing",
+  "home.eyebrow": "陆光咖啡 · LIT Coffee",
   "home.guides": "冲煮指南",
   "home.learn": "学习冲煮",
   "home.learnText": "每种冲煮方式都有分步指南，在家就能照着做：粉水比、研磨度、时间。",

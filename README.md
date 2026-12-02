@@ -1,4 +1,4 @@
-# Lights Landing Coffee — 陆光咖啡
+# LIT Coffee — 陆光咖啡
 
 The shop's website, designed as **the café's bean wall**: a light maple wall
 that stays still while white cards scroll over it, every card laid down a few
